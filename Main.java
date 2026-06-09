@@ -2,7 +2,7 @@ import java.util.*;
 
 class Calculator {
 
-    // Addition (Method Overloading)
+
     int add(int a, int b) {
         return a + b;
     }
@@ -11,7 +11,7 @@ class Calculator {
         return a + b;
     }
 
-    // Subtraction
+   
     int sub(int a, int b) {
         return a - b;
     }
@@ -20,7 +20,7 @@ class Calculator {
         return a - b;
     }
 
-    // Multiplication
+    
     int mul(int a, int b) {
         return a * b;
     }
@@ -29,7 +29,7 @@ class Calculator {
         return a * b;
     }
 
-    // Division with Exception Handling
+   
     int div(int a, int b) {
         try {
             return a / b;
@@ -48,7 +48,7 @@ class Calculator {
         }
     }
 
-    // Scientific Functions
+    
     double squareRoot(double a) {
         return Math.sqrt(a);
     }
@@ -71,7 +71,7 @@ public class Main {
 
         Calculator calc = new Calculator();
 
-        // Testing methods
+        
         System.out.println("Addition (int): " + calc.add(5, 10));
         System.out.println("Addition (double): " + calc.add(5.5, 2.3));
 
